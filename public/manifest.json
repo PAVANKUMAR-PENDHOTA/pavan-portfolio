@@ -1,6 +1,6 @@
 {
-  "short_name": "Portfolio",
-  "name": "Pavankumar Portfolio Website",
+  "short_name": "PP Portfolio",
+  "name": "Pavankumar Pendhota Portfolio",
   "icons": [
     {
       "src": "favicon.png",
@@ -10,6 +10,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#09090B",
+  "background_color": "#09090B"
 }
