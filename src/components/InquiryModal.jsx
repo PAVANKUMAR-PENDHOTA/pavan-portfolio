@@ -11,6 +11,9 @@ import {
 import { PROFILE } from '../data/portfolioData';
 import { LUXURY_EASE } from './MotionPrimitives';
 
+const FORMSUBMIT_ENDPOINT =
+  'https://formsubmit.co/ajax/7804b4d52d701db9bca4e8b9f58cf826';
+
 const PROJECT_SCOPES = [
   'Web & App Build',
   'UI/UX Design',
@@ -55,9 +58,7 @@ export default function InquiryModal({ isOpen, onClose }) {
     setErrorMsg('');
 
     try {
-      const response = await fetch(
-        `https://formsubmit.co/ajax/${PROFILE.email}`,
-        {
+      const response = await fetch(FORMSUBMIT_ENDPOINT, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
