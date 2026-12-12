@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/pavan-portfolio/static/css/main.42040673.css",
-    "main.js": "/pavan-portfolio/static/js/main.551dd21d.js",
+    "main.js": "/pavan-portfolio/static/js/main.df138867.js",
     "static/media/01.png": "/pavan-portfolio/static/media/01.7dfb7750bef6e5f25be4.png",
     "static/media/photo.jpg": "/pavan-portfolio/static/media/photo.2b3cb253e5633d1aea46.jpg",
     "static/media/pass_photo.jpg": "/pavan-portfolio/static/media/pass_photo.0e889dbeeac70e132501.jpg",
@@ -9,10 +9,10 @@
     "static/media/02.jpg": "/pavan-portfolio/static/media/02.2e222b681177a75fdee2.jpg",
     "index.html": "/pavan-portfolio/index.html",
     "main.42040673.css.map": "/pavan-portfolio/static/css/main.42040673.css.map",
-    "main.551dd21d.js.map": "/pavan-portfolio/static/js/main.551dd21d.js.map"
+    "main.df138867.js.map": "/pavan-portfolio/static/js/main.df138867.js.map"
   },
   "entrypoints": [
     "static/css/main.42040673.css",
-    "static/js/main.551dd21d.js"
+    "static/js/main.df138867.js"
   ]
 }
